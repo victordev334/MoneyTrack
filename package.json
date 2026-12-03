@@ -1,0 +1,27 @@
+{
+  "name": "moneytrack",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/copy-ocr-assets.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tesseract.js-data/spa": "^1.0.0",
+    "dexie": "^4.4.7",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6"
+  }
+}
+
